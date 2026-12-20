@@ -12,7 +12,9 @@ vim.api.nvim_create_autocmd({ "FileType" }, {
 			"clangd",
 			"tinymist",
 			"sqls",
-			"svelte"
+			"svelte",
+			"jdtls",
+			"kotlin_lsp"
 		})
 	end,
 	once = true,
