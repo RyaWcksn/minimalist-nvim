@@ -74,6 +74,16 @@ return {
 		end
 		on_dir(project_root or vim.fn.getcwd())
 	end,
+	-- codelens is off by default in typescript-language-server
+	settings = {
+		typescript = {
+			referencesCodeLens = { enabled = true, showOnAllFunctions = true },
+			implementationsCodeLens = { enabled = true },
+		},
+		javascript = {
+			referencesCodeLens = { enabled = true, showOnAllFunctions = true },
+		},
+	},
 	handlers = {
 		['_typescript.rename'] = function(_, result, ctx)
 			local client = assert(vim.lsp.get_client_by_id(ctx.client_id))
